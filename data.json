@@ -141,10 +141,10 @@
     {
       "month": "2026-12",
       "date": "2026-12-01",
-      "nav": 9882507,
-      "navCr": 0.988,
-      "monthReturn": 0.25,
-      "totalReturn": -1.17,
+      "nav": 10106036,
+      "navCr": 1.011,
+      "monthReturn": 2.26,
+      "totalReturn": 1.06,
       "cash": 57257,
       "holdingsCount": 15,
       "bought": [],
@@ -391,65 +391,69 @@
     {
       "date": "2026-12-04",
       "nav": 9882507.238027576
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 10106035.67246056
     }
   ],
   "startDate": "2026-09-18",
   "cash": 57257.174093249254,
-  "lastExecuteDate": "2026-12-04",
+  "lastExecuteDate": "2026-12-07",
   "lastRebalanceMonth": "2026-11",
-  "lastRun": "2026-12-04T05:08:46.833271",
+  "lastRun": "2026-12-07T15:06:52.795336",
   "todayExecutedBuys": [],
   "todayExecutedSells": [],
   "prices": {
     "AUROPHARMA": {
-      "cmp": 1889.0
+      "cmp": 1915.0
     },
     "BOSCHLTD": {
-      "cmp": 53755.0
+      "cmp": 56300.0
     },
     "COFORGE": {
-      "cmp": 2096.6
+      "cmp": 2252.0
     },
     "DIVISLAB": {
-      "cmp": 12847.0
+      "cmp": 12875.0
     },
     "FEDERALBNK": {
-      "cmp": 353.8
+      "cmp": 358.5
     },
     "LAURUSLABS": {
-      "cmp": 2565.7
+      "cmp": 2752.0
     },
     "MAHABANK": {
-      "cmp": 98.18
+      "cmp": 98.9
     },
     "MCX": {
-      "cmp": 4083.3
+      "cmp": 4072.0
     },
     "NAVINFLUOR": {
-      "cmp": 10803.0
+      "cmp": 11049.0
     },
     "PHOENIXLTD": {
-      "cmp": 2216.2
+      "cmp": 2200.0
     },
     "PNB": {
-      "cmp": 150.07
+      "cmp": 151.8
     },
     "RADICO": {
-      "cmp": 4617.2
+      "cmp": 4652.0
     },
     "SOUTHBANK": {
-      "cmp": 56.33
+      "cmp": 56.58
     },
     "TECHM": {
-      "cmp": 918.65
+      "cmp": 963.05
     },
     "WELCORP": {
-      "cmp": 2331.8
+      "cmp": 2391.4
     }
   },
   "note": "This file is auto-updated by GitHub Actions daily at 9:45 AM IST. Ledger reset 2026-09-18 to clean state (pure rank-only strategy); prior journal/trades from -8%-stop era discarded.",
   "niftyAbove200DMA": true,
-  "niftyPrice": 25740.45,
-  "nifty200DMA": 24004.26,
+  "niftyPrice": 25921.2,
+  "nifty200DMA": 24003.89,
   "totalCostsPaid": 53033.56590675
 }
