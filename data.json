@@ -143,7 +143,7 @@
       "date": "2026-12-01",
       "nav": 9169658,
       "navCr": 0.917,
-      "monthReturn": -0.85,
+      "monthReturn": 0.0,
       "totalReturn": -8.3,
       "cash": 57257,
       "holdingsCount": 15,
@@ -447,13 +447,17 @@
     {
       "date": "2026-12-24",
       "nav": 9169658.103834156
+    },
+    {
+      "date": "2026-12-25",
+      "nav": 9169658.103834156
     }
   ],
   "startDate": "2026-09-18",
   "cash": 57257.174093249254,
-  "lastExecuteDate": "2026-12-24",
+  "lastExecuteDate": "2026-12-25",
   "lastRebalanceMonth": "2026-11",
-  "lastRun": "2026-12-24T11:24:59.620170",
+  "lastRun": "2026-12-25T11:28:15.515605",
   "todayExecutedBuys": [],
   "todayExecutedSells": [],
   "prices": {
