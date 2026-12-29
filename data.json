@@ -5,11 +5,6 @@
       "entryPrice": 2573.7,
       "entryDate": "2026-11-30"
     },
-    "WELCORP": {
-      "shares": 285,
-      "entryPrice": 2319.8,
-      "entryDate": "2026-11-30"
-    },
     "DIVISLAB": {
       "shares": 54,
       "entryPrice": 12158.5,
@@ -25,11 +20,6 @@
       "entryPrice": 10390.5,
       "entryDate": "2026-11-30"
     },
-    "SOUTHBANK": {
-      "shares": 11438,
-      "entryPrice": 57.97,
-      "entryDate": "2026-11-30"
-    },
     "BOSCHLTD": {
       "shares": 12,
       "entryPrice": 53100.0,
@@ -38,16 +28,6 @@
     "PNB": {
       "shares": 4435,
       "entryPrice": 149.5,
-      "entryDate": "2026-11-30"
-    },
-    "MAHABANK": {
-      "shares": 6704,
-      "entryPrice": 98.9,
-      "entryDate": "2026-11-30"
-    },
-    "RADICO": {
-      "shares": 137,
-      "entryPrice": 4808.6,
       "entryDate": "2026-11-30"
     },
     "COFORGE": {
@@ -60,11 +40,6 @@
       "entryPrice": 950.5,
       "entryDate": "2026-11-30"
     },
-    "FEDERALBNK": {
-      "shares": 1756,
-      "entryPrice": 377.6,
-      "entryDate": "2026-11-30"
-    },
     "AUROPHARMA": {
       "shares": 356,
       "entryPrice": 1858.0,
@@ -74,6 +49,31 @@
       "shares": 284,
       "entryPrice": 2331.6,
       "entryDate": "2026-11-30"
+    },
+    "GLENMARK": {
+      "shares": 183,
+      "entryPrice": 3312.9,
+      "entryDate": "2026-12-29"
+    },
+    "BEML": {
+      "shares": 251,
+      "entryPrice": 2422.2,
+      "entryDate": "2026-12-29"
+    },
+    "INDHOTEL": {
+      "shares": 668,
+      "entryPrice": 911.0,
+      "entryDate": "2026-12-29"
+    },
+    "BHEL": {
+      "shares": 1341,
+      "entryPrice": 454.0,
+      "entryDate": "2026-12-29"
+    },
+    "KOTAKBANK": {
+      "shares": 1066,
+      "entryPrice": 516.0,
+      "entryDate": "2026-12-29"
     }
   },
   "monthlyJournal": [
@@ -141,36 +141,109 @@
     {
       "month": "2026-12",
       "date": "2026-12-01",
-      "nav": 9180493,
-      "navCr": 0.918,
-      "monthReturn": 0.12,
-      "totalReturn": -8.2,
-      "cash": 57257,
+      "nav": 9166031,
+      "navCr": 0.917,
+      "monthReturn": -0.16,
+      "totalReturn": -8.34,
+      "cash": 344,
       "holdingsCount": 15,
-      "bought": [],
-      "sold": [],
+      "bought": [
+        "KOTAKBANK",
+        "INDHOTEL",
+        "BEML",
+        "BHEL",
+        "GLENMARK"
+      ],
+      "sold": [
+        "WELCORP (+0.9% -> RANK_DROP)",
+        "SOUTHBANK (-18.11% -> RANK_DROP)",
+        "MAHABANK (-13.35% -> RANK_DROP)",
+        "RADICO (-13.42% -> RANK_DROP)",
+        "FEDERALBNK (-11.67% -> RANK_DROP)"
+      ],
       "held": [
         "LAURUSLABS",
-        "WELCORP",
         "DIVISLAB",
         "MCX",
         "NAVINFLUOR",
-        "SOUTHBANK",
         "BOSCHLTD",
         "PNB",
-        "MAHABANK",
-        "RADICO",
         "COFORGE",
         "TECHM",
-        "FEDERALBNK",
         "AUROPHARMA",
         "PHOENIXLTD"
       ],
-      "winsThisMonth": 0,
-      "lossesThisMonth": 0
+      "winsThisMonth": 1,
+      "lossesThisMonth": 4
     }
   ],
-  "completedTrades": [],
+  "completedTrades": [
+    {
+      "ticker": "WELCORP",
+      "entryDate": "2026-11-30",
+      "exitDate": "2026-12-29",
+      "entryPrice": 2319.8,
+      "exitPrice": 2353.0,
+      "shares": 285,
+      "holdDays": 29,
+      "pnlAbs": 5966,
+      "pnlPct": 0.9,
+      "outcome": "WIN",
+      "exitReason": "RANK_DROP"
+    },
+    {
+      "ticker": "SOUTHBANK",
+      "entryDate": "2026-11-30",
+      "exitDate": "2026-12-29",
+      "entryPrice": 57.97,
+      "exitPrice": 47.72,
+      "shares": 11438,
+      "holdDays": 29,
+      "pnlAbs": -120085,
+      "pnlPct": -18.11,
+      "outcome": "LOSS",
+      "exitReason": "RANK_DROP"
+    },
+    {
+      "ticker": "MAHABANK",
+      "entryDate": "2026-11-30",
+      "exitDate": "2026-12-29",
+      "entryPrice": 98.9,
+      "exitPrice": 86.15,
+      "shares": 6704,
+      "holdDays": 29,
+      "pnlAbs": -88486,
+      "pnlPct": -13.35,
+      "outcome": "LOSS",
+      "exitReason": "RANK_DROP"
+    },
+    {
+      "ticker": "RADICO",
+      "entryDate": "2026-11-30",
+      "exitDate": "2026-12-29",
+      "entryPrice": 4808.6,
+      "exitPrice": 4185.2,
+      "shares": 137,
+      "holdDays": 29,
+      "pnlAbs": -88394,
+      "pnlPct": -13.42,
+      "outcome": "LOSS",
+      "exitReason": "RANK_DROP"
+    },
+    {
+      "ticker": "FEDERALBNK",
+      "entryDate": "2026-11-30",
+      "exitDate": "2026-12-29",
+      "entryPrice": 377.6,
+      "exitPrice": 335.3,
+      "shares": 1756,
+      "holdDays": 29,
+      "pnlAbs": -77348,
+      "pnlPct": -11.67,
+      "outcome": "LOSS",
+      "exitReason": "RANK_DROP"
+    }
+  ],
   "navHistory": [
     {
       "date": "2026-09-18",
@@ -455,65 +528,708 @@
     {
       "date": "2026-12-28",
       "nav": 9180493.477979664
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 9166030.741301863
     }
   ],
   "startDate": "2026-09-18",
-  "cash": 57257.174093249254,
-  "lastExecuteDate": "2026-12-28",
-  "lastRebalanceMonth": "2026-11",
-  "lastRun": "2026-12-28T12:58:21.088264",
-  "todayExecutedBuys": [],
-  "todayExecutedSells": [],
+  "cash": 343.5059808171354,
+  "lastExecuteDate": "2026-12-29",
+  "lastRebalanceMonth": "2026-12",
+  "lastRun": "2026-12-29T12:24:44.917900",
+  "todayExecutedBuys": [
+    "GLENMARK",
+    "BEML",
+    "INDHOTEL",
+    "BHEL",
+    "KOTAKBANK"
+  ],
+  "todayExecutedSells": [
+    "WELCORP (+0.9% -> RANK_DROP)",
+    "SOUTHBANK (-18.11% -> RANK_DROP)",
+    "MAHABANK (-13.35% -> RANK_DROP)",
+    "RADICO (-13.42% -> RANK_DROP)",
+    "FEDERALBNK (-11.67% -> RANK_DROP)"
+  ],
   "prices": {
+    "AARTIIND": {
+      "cmp": 444.9
+    },
+    "ABBOTINDIA": {
+      "cmp": 26740.0
+    },
+    "ACC": {
+      "cmp": 1053.9
+    },
+    "ADANIENT": {
+      "cmp": 2256.0
+    },
+    "ADANIPORTS": {
+      "cmp": 1820.0
+    },
+    "ADANIPOWER": {
+      "cmp": 186.9
+    },
+    "AJANTPHARM": {
+      "cmp": 3291.2
+    },
+    "ALKEM": {
+      "cmp": 5305.0
+    },
+    "ALLCARGO": {
+      "cmp": 8.28
+    },
+    "AMBUJACEM": {
+      "cmp": 327.1
+    },
+    "APLAPOLLO": {
+      "cmp": 1579.1
+    },
+    "APOLLOHOSP": {
+      "cmp": 9460.0
+    },
+    "APOLLOTYRE": {
+      "cmp": 426.85
+    },
+    "ASHOKLEY": {
+      "cmp": 134.25
+    },
+    "ASIANPAINT": {
+      "cmp": 2450.0
+    },
+    "ATUL": {
+      "cmp": 4754.5
+    },
+    "AUBANK": {
+      "cmp": 960.4
+    },
     "AUROPHARMA": {
-      "cmp": 1931.1
+      "cmp": 1950.1
+    },
+    "AXISBANK": {
+      "cmp": 1394.9
+    },
+    "BAJAJ-AUTO": {
+      "cmp": 10437.0
+    },
+    "BAJAJFINSV": {
+      "cmp": 1813.9
+    },
+    "BAJFINANCE": {
+      "cmp": 1090.3
+    },
+    "BALKRISIND": {
+      "cmp": 2262.0
+    },
+    "BANDHANBNK": {
+      "cmp": 145.12
+    },
+    "BANKBARODA": {
+      "cmp": 290.5
+    },
+    "BANKINDIA": {
+      "cmp": 159.97
+    },
+    "BEL": {
+      "cmp": 400.0
+    },
+    "BEML": {
+      "cmp": 2422.2
+    },
+    "BHARATFORG": {
+      "cmp": 1842.5
+    },
+    "BHARTIARTL": {
+      "cmp": 1954.0
+    },
+    "BHEL": {
+      "cmp": 454.0
+    },
+    "BIKAJI": {
+      "cmp": 466.4
+    },
+    "BIOCON": {
+      "cmp": 432.0
+    },
+    "BIRLACORPN": {
+      "cmp": 772.15
+    },
+    "BLUEDART": {
+      "cmp": 4450.3
     },
     "BOSCHLTD": {
-      "cmp": 2765.0
+      "cmp": 2800.0
+    },
+    "BPCL": {
+      "cmp": 293.3
+    },
+    "BRIGADE": {
+      "cmp": 546.0
+    },
+    "BRITANNIA": {
+      "cmp": 4713.8
+    },
+    "CANBK": {
+      "cmp": 121.0
+    },
+    "CDSL": {
+      "cmp": 1339.5
+    },
+    "CEATLTD": {
+      "cmp": 3430.3
+    },
+    "CENTRALBK": {
+      "cmp": 31.65
+    },
+    "CGPOWER": {
+      "cmp": 775.7
+    },
+    "CHOLAFIN": {
+      "cmp": 1747.4
+    },
+    "CIPLA": {
+      "cmp": 1513.0
+    },
+    "COALINDIA": {
+      "cmp": 382.2
+    },
+    "COCHINSHIP": {
+      "cmp": 1051.5
     },
     "COFORGE": {
-      "cmp": 2222.0
+      "cmp": 2248.0
+    },
+    "COLPAL": {
+      "cmp": 1593.8
+    },
+    "CONCOR": {
+      "cmp": 394.0
+    },
+    "COROMANDEL": {
+      "cmp": 2055.9
+    },
+    "CROMPTON": {
+      "cmp": 218.69
+    },
+    "CSBBANK": {
+      "cmp": 284.05
+    },
+    "CUMMINSIND": {
+      "cmp": 4330.4
+    },
+    "DABUR": {
+      "cmp": 375.7
+    },
+    "DALBHARAT": {
+      "cmp": 1353.2
+    },
+    "DEEPAKNTR": {
+      "cmp": 1582.2
+    },
+    "DEVYANI": {
+      "cmp": 120.08
     },
     "DIVISLAB": {
-      "cmp": 12954.0
+      "cmp": 13253.0
+    },
+    "DIXON": {
+      "cmp": 12120.0
+    },
+    "DRREDDY": {
+      "cmp": 1358.0
+    },
+    "EICHERMOT": {
+      "cmp": 8400.0
+    },
+    "EMAMILTD": {
+      "cmp": 432.8
+    },
+    "EQUITASBNK": {
+      "cmp": 47.92
+    },
+    "ESCORTS": {
+      "cmp": 2460.7
+    },
+    "EXIDEIND": {
+      "cmp": 409.2
     },
     "FEDERALBNK": {
-      "cmp": 342.0
+      "cmp": 335.3
+    },
+    "FORTIS": {
+      "cmp": 920.95
+    },
+    "GAIL": {
+      "cmp": 179.0
+    },
+    "GILLETTE": {
+      "cmp": 7353.0
+    },
+    "GLAXO": {
+      "cmp": 2895.3
+    },
+    "GLENMARK": {
+      "cmp": 3312.9
+    },
+    "GODFRYPHLP": {
+      "cmp": 1590.0
+    },
+    "GODREJCP": {
+      "cmp": 835.0
+    },
+    "GODREJIND": {
+      "cmp": 1044.9
+    },
+    "GODREJPROP": {
+      "cmp": 1743.0
+    },
+    "GRANULES": {
+      "cmp": 856.3
+    },
+    "GRASIM": {
+      "cmp": 3109.4
+    },
+    "GVKPIL": {
+      "cmp": 1.71
+    },
+    "HAL": {
+      "cmp": 5452.0
+    },
+    "HAVELLS": {
+      "cmp": 1029.7
+    },
+    "HCLTECH": {
+      "cmp": 1399.9
+    },
+    "HDFCBANK": {
+      "cmp": 850.75
+    },
+    "HDFCLIFE": {
+      "cmp": 587.3
+    },
+    "HEIDELBERG": {
+      "cmp": 112.71
+    },
+    "HEROMOTOCO": {
+      "cmp": 5261.0
+    },
+    "HGINFRA": {
+      "cmp": 355.35
+    },
+    "HINDALCO": {
+      "cmp": 901.7
+    },
+    "HINDCOPPER": {
+      "cmp": 371.15
+    },
+    "HINDUNILVR": {
+      "cmp": 2149.8
+    },
+    "HINDZINC": {
+      "cmp": 522.45
+    },
+    "ICICIBANK": {
+      "cmp": 1642.1
+    },
+    "IDBI": {
+      "cmp": 72.15
+    },
+    "IDEA": {
+      "cmp": 10.54
+    },
+    "IDFCFIRSTB": {
+      "cmp": 79.3
+    },
+    "IEX": {
+      "cmp": 106.17
+    },
+    "IGL": {
+      "cmp": 147.08
+    },
+    "INDHOTEL": {
+      "cmp": 911.0
+    },
+    "INDIACEM": {
+      "cmp": 244.95
+    },
+    "INDIAMART": {
+      "cmp": 1422.8
+    },
+    "INDIANB": {
+      "cmp": 847.9
+    },
+    "INDIGO": {
+      "cmp": 5300.0
+    },
+    "INDUSINDBK": {
+      "cmp": 988.0
+    },
+    "INFY": {
+      "cmp": 1088.5
+    },
+    "IOC": {
+      "cmp": 147.0
+    },
+    "IPCALAB": {
+      "cmp": 1798.0
+    },
+    "IRB": {
+      "cmp": 15.37
+    },
+    "IRCTC": {
+      "cmp": 426.65
+    },
+    "IRFC": {
+      "cmp": 75.42
+    },
+    "ITC": {
+      "cmp": 298.05
+    },
+    "JINDALSAW": {
+      "cmp": 227.96
+    },
+    "JINDALSTEL": {
+      "cmp": 1090.6
+    },
+    "JKCEMENT": {
+      "cmp": 5090.5
+    },
+    "JKTYRE": {
+      "cmp": 333.75
+    },
+    "JPPOWER": {
+      "cmp": 10.92
+    },
+    "JSWENERGY": {
+      "cmp": 482.25
+    },
+    "JSWSTEEL": {
+      "cmp": 1318.9
+    },
+    "JUBLFOOD": {
+      "cmp": 405.4
+    },
+    "JYOTHYLAB": {
+      "cmp": 198.5
+    },
+    "KNRCON": {
+      "cmp": 94.7
+    },
+    "KOLTEPATIL": {
+      "cmp": 425.65
+    },
+    "KOTAKBANK": {
+      "cmp": 516.0
+    },
+    "KPITTECH": {
+      "cmp": 539.6
+    },
+    "KTKBANK": {
+      "cmp": 264.05
+    },
+    "LALPATHLAB": {
+      "cmp": 1942.4
     },
     "LAURUSLABS": {
-      "cmp": 2840.0
+      "cmp": 2871.7
+    },
+    "LEMONTREE": {
+      "cmp": 112.54
+    },
+    "LICHSGFIN": {
+      "cmp": 560.05
+    },
+    "LT": {
+      "cmp": 4187.0
+    },
+    "LUPIN": {
+      "cmp": 2122.8
+    },
+    "M&M": {
+      "cmp": 3457.2
     },
     "MAHABANK": {
-      "cmp": 87.6
+      "cmp": 86.15
+    },
+    "MAHLIFE": {
+      "cmp": 279.4
+    },
+    "MAHLOG": {
+      "cmp": 334.7
+    },
+    "MARICO": {
+      "cmp": 944.35
+    },
+    "MARKSANS": {
+      "cmp": 276.05
+    },
+    "MARUTI": {
+      "cmp": 12963.0
+    },
+    "MAXHEALTH": {
+      "cmp": 1108.9
+    },
+    "MAZDOCK": {
+      "cmp": 1853.5
     },
     "MCX": {
-      "cmp": 3827.8
+      "cmp": 3869.0
+    },
+    "METROPOLIS": {
+      "cmp": 667.1
+    },
+    "MFSL": {
+      "cmp": 1406.0
+    },
+    "MMTC": {
+      "cmp": 50.71
+    },
+    "MOIL": {
+      "cmp": 238.73
+    },
+    "MOTHERSON": {
+      "cmp": 166.5
+    },
+    "MPHASIS": {
+      "cmp": 2256.7
+    },
+    "MRF": {
+      "cmp": 132955.0
+    },
+    "MRPL": {
+      "cmp": 144.41
+    },
+    "MUTHOOTFIN": {
+      "cmp": 2490.4
+    },
+    "NAUKRI": {
+      "cmp": 1133.4
     },
     "NAVINFLUOR": {
-      "cmp": 11908.0
+      "cmp": 11730.0
+    },
+    "NBCC": {
+      "cmp": 70.7
+    },
+    "NCC": {
+      "cmp": 111.02
+    },
+    "NESTLEIND": {
+      "cmp": 1288.9
+    },
+    "NHPC": {
+      "cmp": 76.54
+    },
+    "NLCINDIA": {
+      "cmp": 218.0
+    },
+    "NMDC": {
+      "cmp": 64.85
+    },
+    "NTPC": {
+      "cmp": 317.0
+    },
+    "OBEROIRLTY": {
+      "cmp": 1703.6
+    },
+    "OFSS": {
+      "cmp": 9011.0
+    },
+    "OIL": {
+      "cmp": 424.0
+    },
+    "ONGC": {
+      "cmp": 216.0
+    },
+    "ORIENTCEM": {
+      "cmp": 105.78
+    },
+    "PAGEIND": {
+      "cmp": 29185.0
+    },
+    "PERSISTENT": {
+      "cmp": 6108.0
+    },
+    "PFC": {
+      "cmp": 307.5
+    },
+    "PFIZER": {
+      "cmp": 3649.4
     },
     "PHOENIXLTD": {
-      "cmp": 2385.0
+      "cmp": 2362.9
+    },
+    "PIIND": {
+      "cmp": 1270.0
     },
     "PNB": {
-      "cmp": 144.4
+      "cmp": 142.15
+    },
+    "POWERGRID": {
+      "cmp": 266.7
+    },
+    "PRESTIGE": {
+      "cmp": 1648.0
     },
     "RADICO": {
-      "cmp": 4229.4
+      "cmp": 4185.2
+    },
+    "RAMCOCEM": {
+      "cmp": 695.75
+    },
+    "RBLBANK": {
+      "cmp": 412.5
+    },
+    "RCOM": {
+      "cmp": 0.67
+    },
+    "RECLTD": {
+      "cmp": 279.5
+    },
+    "RELAXO": {
+      "cmp": 247.0
+    },
+    "RELIANCE": {
+      "cmp": 1221.0
+    },
+    "RVNL": {
+      "cmp": 179.8
+    },
+    "SAIL": {
+      "cmp": 150.6
+    },
+    "SANOFI": {
+      "cmp": 3180.1
+    },
+    "SBILIFE": {
+      "cmp": 1724.5
+    },
+    "SBIN": {
+      "cmp": 1085.1
+    },
+    "SHREECEM": {
+      "cmp": 22340.0
+    },
+    "SHRIRAMFIN": {
+      "cmp": 852.6
+    },
+    "SIEMENS": {
+      "cmp": 3791.0
+    },
+    "SOLARINDS": {
+      "cmp": 19880.0
     },
     "SOUTHBANK": {
-      "cmp": 47.01
+      "cmp": 47.72
+    },
+    "SRF": {
+      "cmp": 2453.7
+    },
+    "STAR": {
+      "cmp": 971.0
+    },
+    "STARCEMENT": {
+      "cmp": 148.88
+    },
+    "SUNPHARMA": {
+      "cmp": 2167.5
+    },
+    "SUNTECK": {
+      "cmp": 354.65
+    },
+    "SUZLON": {
+      "cmp": 32.0
+    },
+    "TATACONSUM": {
+      "cmp": 1095.8
+    },
+    "TATAELXSI": {
+      "cmp": 3682.3
+    },
+    "TATAPOWER": {
+      "cmp": 316.15
+    },
+    "TATASTEEL": {
+      "cmp": 157.95
+    },
+    "TCI": {
+      "cmp": 728.9
+    },
+    "TCS": {
+      "cmp": 2470.7
     },
     "TECHM": {
-      "cmp": 904.2
+      "cmp": 905.3
+    },
+    "THERMAX": {
+      "cmp": 2656.5
+    },
+    "TITAN": {
+      "cmp": 4772.0
+    },
+    "TMB": {
+      "cmp": 690.95
+    },
+    "TORNTPHARM": {
+      "cmp": 5150.0
+    },
+    "TORNTPOWER": {
+      "cmp": 1204.0
+    },
+    "TRENT": {
+      "cmp": 3264.0
+    },
+    "TVSMOTOR": {
+      "cmp": 4307.6
+    },
+    "UBL": {
+      "cmp": 1232.5
+    },
+    "ULTRACEMCO": {
+      "cmp": 11715.0
+    },
+    "UNIONBANK": {
+      "cmp": 196.03
+    },
+    "UPL": {
+      "cmp": 477.7
+    },
+    "VBL": {
+      "cmp": 417.85
+    },
+    "VEDL": {
+      "cmp": 223.0
+    },
+    "VINATIORGA": {
+      "cmp": 1192.2
+    },
+    "VOLTAS": {
+      "cmp": 1146.7
+    },
+    "VRLLOG": {
+      "cmp": 307.55
+    },
+    "VSTIND": {
+      "cmp": 185.3
     },
     "WELCORP": {
-      "cmp": 2294.2
+      "cmp": 2353.0
+    },
+    "WESTLIFE": {
+      "cmp": 579.9
+    },
+    "WIPRO": {
+      "cmp": 183.18
+    },
+    "YESBANK": {
+      "cmp": 21.21
     }
   },
   "note": "This file is auto-updated by GitHub Actions daily at 9:45 AM IST. Ledger reset 2026-09-18 to clean state (pure rank-only strategy); prior journal/trades from -8%-stop era discarded.",
   "niftyAbove200DMA": true,
-  "niftyPrice": 25390.65,
-  "nifty200DMA": 24021.28,
-  "totalCostsPaid": 53033.56590675
+  "niftyPrice": 25274.85,
+  "nifty200DMA": 24023.83,
+  "totalCostsPaid": 84431.52353334258
 }
