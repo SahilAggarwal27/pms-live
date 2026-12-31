@@ -141,10 +141,10 @@
     {
       "month": "2026-12",
       "date": "2026-12-01",
-      "nav": 9087924,
-      "navCr": 0.909,
-      "monthReturn": -0.85,
-      "totalReturn": -9.12,
+      "nav": 9115545,
+      "navCr": 0.912,
+      "monthReturn": 0.3,
+      "totalReturn": -8.84,
       "cash": 344,
       "holdingsCount": 15,
       "bought": [
@@ -536,65 +536,69 @@
     {
       "date": "2026-12-30",
       "nav": 9087923.99827513
+    },
+    {
+      "date": "2026-12-31",
+      "nav": 9115544.624617903
     }
   ],
   "startDate": "2026-09-18",
   "cash": 343.5059808171354,
-  "lastExecuteDate": "2026-12-30",
+  "lastExecuteDate": "2026-12-31",
   "lastRebalanceMonth": "2026-12",
-  "lastRun": "2026-12-30T11:47:53.114109",
+  "lastRun": "2026-12-31T12:12:40.849301",
   "todayExecutedBuys": [],
   "todayExecutedSells": [],
   "prices": {
     "AUROPHARMA": {
-      "cmp": 1948.0
+      "cmp": 1922.6
     },
     "BEML": {
-      "cmp": 2395.6
+      "cmp": 2382.0
     },
     "BHEL": {
-      "cmp": 426.0
+      "cmp": 443.25
     },
     "BOSCHLTD": {
-      "cmp": 2805.0
+      "cmp": 2855.0
     },
     "COFORGE": {
-      "cmp": 2291.0
+      "cmp": 2290.0
     },
     "DIVISLAB": {
-      "cmp": 13290.0
+      "cmp": 13080.0
     },
     "GLENMARK": {
-      "cmp": 3412.5
+      "cmp": 3361.3
     },
     "INDHOTEL": {
-      "cmp": 907.0
+      "cmp": 925.3
     },
     "KOTAKBANK": {
-      "cmp": 506.3
+      "cmp": 521.7
     },
     "LAURUSLABS": {
-      "cmp": 2631.3
+      "cmp": 2687.0
     },
     "MCX": {
-      "cmp": 3809.8
+      "cmp": 3908.5
     },
     "NAVINFLUOR": {
-      "cmp": 11665.0
+      "cmp": 11193.0
     },
     "PHOENIXLTD": {
-      "cmp": 2402.3
+      "cmp": 2414.5
     },
     "PNB": {
-      "cmp": 144.3
+      "cmp": 143.55
     },
     "TECHM": {
-      "cmp": 906.35
+      "cmp": 918.0
     }
   },
   "note": "This file is auto-updated by GitHub Actions daily at 9:45 AM IST. Ledger reset 2026-09-18 to clean state (pure rank-only strategy); prior journal/trades from -8%-stop era discarded.",
   "niftyAbove200DMA": true,
-  "niftyPrice": 25078.65,
-  "nifty200DMA": 24026.97,
+  "niftyPrice": 25309.9,
+  "nifty200DMA": 24033.38,
   "totalCostsPaid": 84431.52353334258
 }
