@@ -175,6 +175,37 @@
       ],
       "winsThisMonth": 1,
       "lossesThisMonth": 4
+    },
+    {
+      "month": "2027-01",
+      "date": "2027-01-01",
+      "nav": 9119386,
+      "navCr": 0.912,
+      "monthReturn": 0.04,
+      "totalReturn": -8.81,
+      "cash": 344,
+      "holdingsCount": 15,
+      "bought": [],
+      "sold": [],
+      "held": [
+        "LAURUSLABS",
+        "DIVISLAB",
+        "MCX",
+        "NAVINFLUOR",
+        "BOSCHLTD",
+        "PNB",
+        "COFORGE",
+        "TECHM",
+        "AUROPHARMA",
+        "PHOENIXLTD",
+        "GLENMARK",
+        "BEML",
+        "INDHOTEL",
+        "BHEL",
+        "KOTAKBANK"
+      ],
+      "winsThisMonth": 0,
+      "lossesThisMonth": 0
     }
   ],
   "completedTrades": [
@@ -540,65 +571,69 @@
     {
       "date": "2026-12-31",
       "nav": 9115544.624617903
+    },
+    {
+      "date": "2027-01-01",
+      "nav": 9119385.599624006
     }
   ],
   "startDate": "2026-09-18",
   "cash": 343.5059808171354,
-  "lastExecuteDate": "2026-12-31",
+  "lastExecuteDate": "2027-01-01",
   "lastRebalanceMonth": "2026-12",
-  "lastRun": "2026-12-31T12:12:40.849301",
+  "lastRun": "2027-01-01T12:42:14.676920",
   "todayExecutedBuys": [],
   "todayExecutedSells": [],
   "prices": {
     "AUROPHARMA": {
-      "cmp": 1922.6
+      "cmp": 1913.2
     },
     "BEML": {
-      "cmp": 2382.0
+      "cmp": 2528.5
     },
     "BHEL": {
-      "cmp": 443.25
+      "cmp": 430.0
     },
     "BOSCHLTD": {
-      "cmp": 2855.0
+      "cmp": 2880.0
     },
     "COFORGE": {
-      "cmp": 2290.0
+      "cmp": 2271.2
     },
     "DIVISLAB": {
-      "cmp": 13080.0
+      "cmp": 13097.0
     },
     "GLENMARK": {
-      "cmp": 3361.3
+      "cmp": 3374.7
     },
     "INDHOTEL": {
-      "cmp": 925.3
+      "cmp": 911.0
     },
     "KOTAKBANK": {
-      "cmp": 521.7
+      "cmp": 519.1
     },
     "LAURUSLABS": {
-      "cmp": 2687.0
+      "cmp": 2701.9
     },
     "MCX": {
-      "cmp": 3908.5
+      "cmp": 4023.0
     },
     "NAVINFLUOR": {
-      "cmp": 11193.0
+      "cmp": 11189.0
     },
     "PHOENIXLTD": {
-      "cmp": 2414.5
+      "cmp": 2392.0
     },
     "PNB": {
-      "cmp": 143.55
+      "cmp": 141.2
     },
     "TECHM": {
-      "cmp": 918.0
+      "cmp": 914.5
     }
   },
   "note": "This file is auto-updated by GitHub Actions daily at 9:45 AM IST. Ledger reset 2026-09-18 to clean state (pure rank-only strategy); prior journal/trades from -8%-stop era discarded.",
   "niftyAbove200DMA": true,
-  "niftyPrice": 25309.9,
-  "nifty200DMA": 24033.38,
+  "niftyPrice": 25275.5,
+  "nifty200DMA": 24038.45,
   "totalCostsPaid": 84431.52353334258
 }
